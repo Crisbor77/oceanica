@@ -130,6 +130,14 @@ Oceanica/
         └── resources/img/
 ```
 
+## Créditos
+
+Proyecto desarrollado en equipo como parte de un curso académico.
+
+- **Diego**
+- **Cristian (`crisb`)**
+- **Reyne**
+
 ## Nota académica
 
 Este repositorio conserva el código, la arquitectura, los comentarios y las funcionalidades originales como evidencia de la evolución académica del proyecto.
